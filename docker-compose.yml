@@ -1,0 +1,10 @@
+services:
+  fitgirl-completed-mover:
+    image: ghcr.io/tanzatechxyz/fitgirl-completed-mover:latest
+    container_name: fitgirl-completed-mover
+    restart: unless-stopped
+    environment:
+      GAMES_DIR: /games
+      SCAN_INTERVAL: 30
+    volumes:
+      - /path/to/your/games:/games
